@@ -1,0 +1,419 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:2:1-166:12
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:2:1-166:12
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:2:1-166:12
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:2:1-166:12
+MERGED from [com.android.support:appcompat-v7:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\appcompat-v7-27.1.1.aar\33a2249ea01009cb47dfd6a82131bc41\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\constraint-layout-1.1.3.aar\69391817090ae8ca528613642e775570\AndroidManifest.xml:2:1-11:12
+MERGED from [com.android.support:support-v4:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-v4-27.1.1.aar\39434cf27ce2cf52b444ea41e9278a7a\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:animated-vector-drawable:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\animated-vector-drawable-27.1.1.aar\8434658c14598b87086315b068afc1ee\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-vector-drawable:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-vector-drawable-27.1.1.aar\3fcb910feefcb195714d1971f7af4c3e\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:recyclerview-v7:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\recyclerview-v7-27.1.1.aar\68e57d67005aa23ec469d94b00891dcd\AndroidManifest.xml:17:1-22:12
+MERGED from [pl.droidsonroids.gif:android-gif-drawable:1.2.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\android-gif-drawable-1.2.1.aar\c01fa7073f79f5feb1090c48f05fdaa7\AndroidManifest.xml:2:1-11:12
+MERGED from [com.github.licheedev.Android-SerialPort-API:serialport:1.0.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\serialport-1.0.1.aar\5443a93ab22bcd1eefd9eb541b5ee06a\AndroidManifest.xml:2:1-17:12
+MERGED from [com.github.bumptech.glide:glide:4.8.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\glide-4.8.0.aar\5d599858b4ebc58d6845150a25796f39\AndroidManifest.xml:2:1-12:12
+MERGED from [com.jakewharton:butterknife:8.6.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\butterknife-8.6.0.aar\9ebdaae711a502db211e8bcf6fc66602\AndroidManifest.xml:2:1-7:12
+MERGED from [cn.bingoogolapple:bga-banner:2.2.5] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\bga-banner-2.2.5.aar\95f55e2354718b007113da8a808177b0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.tencent.bugly:nativecrashreport:3.7.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\nativecrashreport-3.7.1.aar\3ac1ab55771f563e9f132ef58383fd7a\AndroidManifest.xml:2:1-9:12
+MERGED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:2:1-32:12
+MERGED from [com.tencent.bugly:crashreport:3.3.92] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\crashreport-3.3.92.aar\6cb251d2c3da58356440e6ad77baee41\AndroidManifest.xml:2:1-9:12
+MERGED from [com.jakewharton.rxbinding2:rxbinding:2.0.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\rxbinding-2.0.0.aar\cafdeb2036fa1596ed9484e8c12f01a2\AndroidManifest.xml:2:1-8:12
+MERGED from [com.android.support:support-fragment:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-fragment-27.1.1.aar\da995120c1cc352e335ccffa91e80249\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-core-ui:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-core-ui-27.1.1.aar\594a1a53ffdd1ba5188bdf06f002e60e\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-core-utils:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-core-utils-27.1.1.aar\4d9cb4a4b05473d0ff8479e24e4cfd87\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-media-compat:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-media-compat-27.1.1.aar\c1249233f760047075d5c120e0cd4f60\AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.8.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\gifdecoder-4.8.0.aar\af24469385c64a4f94cc756da06ce50c\AndroidManifest.xml:2:1-11:12
+MERGED from [com.android.support:support-compat:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-compat-27.1.1.aar\30c9fc501ad1756137047cf8651b3b8f\AndroidManifest.xml:17:1-22:12
+MERGED from [io.reactivex.rxjava2:rxandroid:2.0.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\rxandroid-2.0.0.aar\1cfc3859aa9eb9816395eeb5e92368c0\AndroidManifest.xml:15:1-21:12
+MERGED from [android.arch.lifecycle:livedata-core:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\livedata-core-1.1.0.aar\40e959b86f62a4d9b7f9a5c08a09dc8e\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:viewmodel:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\viewmodel-1.1.0.aar\29935d5ecdd0d0c48dd4ab05db40d15b\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:runtime:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\runtime-1.1.0.aar\71d56ea3951e4a167ca30fe79202a9c0\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.core:runtime:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\runtime-1.1.0.aar\c4fdef6ecc534e44e1a34885a1252d10\AndroidManifest.xml:17:1-22:12
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:2:1-166:12
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:2:1-166:12
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:2:1-166:12
+	package
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:3:5-38
+		INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+	android:sharedUserId
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:5:5-46
+	android:versionName
+		INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:2:1-166:12
+		INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:2:1-166:12
+		INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:2:11-69
+	android:installLocation
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:4:5-43
+uses-permission#android.permission.WAKE_LOCK
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:7:5-68
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:7:22-65
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:8:5-81
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:8:22-78
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:9:22-76
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:10:5-75
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:10:22-72
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:11:5-80
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:11:22-77
+uses-permission#android.permission.INTERNET
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:12:5-67
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:12:22-64
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:13:5-81
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:13:22-78
+permission#android.permission.CHANGE_CONFIGURATION
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:15:5-74
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:15:17-71
+permission#android.permission.WRITE_APN_SETTINGS
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:16:5-72
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:16:17-69
+permission#android.permission.SHUTDOWN
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:17:5-62
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:17:17-59
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:19:5-81
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:19:22-78
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:20:5-76
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:20:22-73
+uses-permission#android.permission.CHANGE_NETWORK_STATE
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:21:5-79
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:21:22-76
+uses-permission#android.permission.USES_POLICY_FORCE_LOCK
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:22:5-81
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:22:22-78
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:23:5-79
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:23:22-76
+permission#android.permission.READ_LOGS
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:25:5-63
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:25:17-60
+permission#android.permission.DEVICE_POWER
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:27:5-66
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:27:17-63
+permission#android.permission.WRITE_SETTINGS
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:28:5-68
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:28:17-65
+permission#android.permission.WAKE_LOCK
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:29:5-63
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:29:17-60
+permission#android.permission.WRITE_SECURE_SETTINGS
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:30:5-75
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:30:17-72
+permission#android.permission.USES_POLICY_FORCE_LOCK
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:31:5-76
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:31:17-73
+permission#android.permission.MOUNT_UNMOUNT_FILESYSTEMS
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:32:5-79
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:32:17-76
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:34:5-80
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:34:22-77
+uses-permission#android.permission.CHANGE_CONFIGURATION
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:36:5-79
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:36:22-76
+uses-permission#android.permission.CHANGE_WIFI_STATE
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:38:5-76
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:38:22-73
+application
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:40:5-164:19
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\constraint-layout-1.1.3.aar\69391817090ae8ca528613642e775570\AndroidManifest.xml:9:5-20
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\constraint-layout-1.1.3.aar\69391817090ae8ca528613642e775570\AndroidManifest.xml:9:5-20
+MERGED from [com.github.licheedev.Android-SerialPort-API:serialport:1.0.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\serialport-1.0.1.aar\5443a93ab22bcd1eefd9eb541b5ee06a\AndroidManifest.xml:11:5-15:19
+MERGED from [com.github.licheedev.Android-SerialPort-API:serialport:1.0.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\serialport-1.0.1.aar\5443a93ab22bcd1eefd9eb541b5ee06a\AndroidManifest.xml:11:5-15:19
+MERGED from [com.github.bumptech.glide:glide:4.8.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\glide-4.8.0.aar\5d599858b4ebc58d6845150a25796f39\AndroidManifest.xml:10:5-20
+MERGED from [com.github.bumptech.glide:glide:4.8.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\glide-4.8.0.aar\5d599858b4ebc58d6845150a25796f39\AndroidManifest.xml:10:5-20
+MERGED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:11:5-30:19
+MERGED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:11:5-30:19
+MERGED from [com.github.bumptech.glide:gifdecoder:4.8.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\gifdecoder-4.8.0.aar\af24469385c64a4f94cc756da06ce50c\AndroidManifest.xml:9:5-20
+MERGED from [com.github.bumptech.glide:gifdecoder:4.8.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\gifdecoder-4.8.0.aar\af24469385c64a4f94cc756da06ce50c\AndroidManifest.xml:9:5-20
+	android:supportsRtl
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:46:9-35
+	android:label
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:44:9-41
+	android:roundIcon
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:45:9-54
+	android:icon
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:43:9-43
+	android:allowBackup
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:42:9-35
+	android:theme
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:47:9-40
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:41:9-38
+activity#com.sharing.app.rentbox.activity.MainActivity
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:48:9-59:20
+	android:launchMode
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:52:13-44
+	android:exported
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:51:13-36
+	android:configChanges
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:50:13-43
+	android:theme
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:53:13-51
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:49:13-50
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:54:13-58:29
+action#android.intent.action.MAIN
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:55:17-69
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:55:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:57:17-77
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:57:27-74
+activity#com.sharing.app.rentbox.activity.DataActivity
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:60:9-73:20
+	android:windowSoftInputMode
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:64:13-54
+	android:exported
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:62:13-36
+	android:theme
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:63:13-51
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:61:13-50
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.DEFAULT+data:mimeType:text/html+data:mimeType:text/plain
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:65:13-72:29
+category#android.intent.category.DEFAULT
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:66:17-76
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:66:27-73
+action#android.intent.action.VIEW
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:68:17-69
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:68:25-66
+data
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:70:17-54
+	android:mimeType
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:70:23-51
+activity#com.sharing.app.rentbox.activity.BootBroadCastActivity
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:76:9-79:54
+	android:launchMode
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:78:13-44
+	android:theme
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:79:13-51
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:77:13-59
+receiver#com.sharing.app.rentbox.bootbroadcast.BootBroadCastMqttData
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:83:9-90:20
+	android:exported
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:85:13-36
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:84:13-64
+intent-filter#action:name:com.sharing.app.update.action.PACKAGE_MQTT_DATA+action:name:com.sharing.app.update.action.PACKAGE_MQTT_STATUS
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:86:13-89:29
+action#com.sharing.app.update.action.PACKAGE_MQTT_DATA
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:87:17-90
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:87:25-87
+action#com.sharing.app.update.action.PACKAGE_MQTT_STATUS
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:88:17-92
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:88:25-89
+service#com.sharing.app.rentbox.serialport.SerialPortService
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:93:9-96:39
+	android:enabled
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:95:13-35
+	android:exported
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:96:13-36
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:94:13-57
+service#com.sharing.app.rentbox.serialport.SerialPortService2
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:97:9-100:39
+	android:enabled
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:99:13-35
+	android:exported
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:100:13-36
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:98:13-58
+service#com.sharing.app.rentbox.service.TimeService
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:102:9-105:39
+	android:enabled
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:104:13-35
+	android:exported
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:105:13-36
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:103:13-48
+service#com.sharing.app.rentbox.service.RebootService
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:107:9-110:39
+	android:enabled
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:109:13-35
+	android:exported
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:110:13-36
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:108:13-50
+service#com.sharing.app.rentbox.service.IoService
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:113:9-116:39
+	android:enabled
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:115:13-35
+	android:exported
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:116:13-36
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:114:13-46
+service#com.sharing.app.rentbox.service.ConfigService
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:118:9-121:39
+	android:enabled
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:120:13-35
+	android:exported
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:121:13-36
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:119:13-50
+service#com.sharing.app.rentbox.service.DefaultConfigService
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:123:9-126:39
+	android:enabled
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:125:13-35
+	android:exported
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:126:13-36
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:124:13-57
+receiver#com.sharing.app.rentbox.bootbroadcast.NetworkChangeReceiver
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:130:9-143:20
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:130:19-70
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE+action:name:android.net.wifi.STATE_CHANGE+action:name:android.net.wifi.WIFI_STATE_CHANGED
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:138:13-142:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:139:17-79
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:139:25-76
+action#android.net.wifi.WIFI_STATE_CHANGED
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:140:17-78
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:140:25-75
+action#android.net.wifi.STATE_CHANGE
+ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:141:17-72
+	android:name
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml:141:25-69
+uses-sdk
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+MERGED from [com.android.support:appcompat-v7:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\appcompat-v7-27.1.1.aar\33a2249ea01009cb47dfd6a82131bc41\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:appcompat-v7:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\appcompat-v7-27.1.1.aar\33a2249ea01009cb47dfd6a82131bc41\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\constraint-layout-1.1.3.aar\69391817090ae8ca528613642e775570\AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\constraint-layout-1.1.3.aar\69391817090ae8ca528613642e775570\AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.support:support-v4:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-v4-27.1.1.aar\39434cf27ce2cf52b444ea41e9278a7a\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-v4:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-v4-27.1.1.aar\39434cf27ce2cf52b444ea41e9278a7a\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:animated-vector-drawable:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\animated-vector-drawable-27.1.1.aar\8434658c14598b87086315b068afc1ee\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:animated-vector-drawable:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\animated-vector-drawable-27.1.1.aar\8434658c14598b87086315b068afc1ee\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-vector-drawable-27.1.1.aar\3fcb910feefcb195714d1971f7af4c3e\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-vector-drawable-27.1.1.aar\3fcb910feefcb195714d1971f7af4c3e\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:recyclerview-v7:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\recyclerview-v7-27.1.1.aar\68e57d67005aa23ec469d94b00891dcd\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:recyclerview-v7:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\recyclerview-v7-27.1.1.aar\68e57d67005aa23ec469d94b00891dcd\AndroidManifest.xml:20:5-44
+MERGED from [pl.droidsonroids.gif:android-gif-drawable:1.2.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\android-gif-drawable-1.2.1.aar\c01fa7073f79f5feb1090c48f05fdaa7\AndroidManifest.xml:7:5-9:41
+MERGED from [pl.droidsonroids.gif:android-gif-drawable:1.2.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\android-gif-drawable-1.2.1.aar\c01fa7073f79f5feb1090c48f05fdaa7\AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.licheedev.Android-SerialPort-API:serialport:1.0.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\serialport-1.0.1.aar\5443a93ab22bcd1eefd9eb541b5ee06a\AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.licheedev.Android-SerialPort-API:serialport:1.0.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\serialport-1.0.1.aar\5443a93ab22bcd1eefd9eb541b5ee06a\AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.bumptech.glide:glide:4.8.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\glide-4.8.0.aar\5d599858b4ebc58d6845150a25796f39\AndroidManifest.xml:6:5-8:41
+MERGED from [com.github.bumptech.glide:glide:4.8.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\glide-4.8.0.aar\5d599858b4ebc58d6845150a25796f39\AndroidManifest.xml:6:5-8:41
+MERGED from [com.jakewharton:butterknife:8.6.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\butterknife-8.6.0.aar\9ebdaae711a502db211e8bcf6fc66602\AndroidManifest.xml:5:5-43
+MERGED from [com.jakewharton:butterknife:8.6.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\butterknife-8.6.0.aar\9ebdaae711a502db211e8bcf6fc66602\AndroidManifest.xml:5:5-43
+MERGED from [cn.bingoogolapple:bga-banner:2.2.5] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\bga-banner-2.2.5.aar\95f55e2354718b007113da8a808177b0\AndroidManifest.xml:5:5-7:41
+MERGED from [cn.bingoogolapple:bga-banner:2.2.5] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\bga-banner-2.2.5.aar\95f55e2354718b007113da8a808177b0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.tencent.bugly:nativecrashreport:3.7.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\nativecrashreport-3.7.1.aar\3ac1ab55771f563e9f132ef58383fd7a\AndroidManifest.xml:5:5-7:41
+MERGED from [com.tencent.bugly:nativecrashreport:3.7.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\nativecrashreport-3.7.1.aar\3ac1ab55771f563e9f132ef58383fd7a\AndroidManifest.xml:5:5-7:41
+MERGED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:7:5-9:41
+MERGED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:7:5-9:41
+MERGED from [com.tencent.bugly:crashreport:3.3.92] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\crashreport-3.3.92.aar\6cb251d2c3da58356440e6ad77baee41\AndroidManifest.xml:5:5-7:41
+MERGED from [com.tencent.bugly:crashreport:3.3.92] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\crashreport-3.3.92.aar\6cb251d2c3da58356440e6ad77baee41\AndroidManifest.xml:5:5-7:41
+MERGED from [com.jakewharton.rxbinding2:rxbinding:2.0.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\rxbinding-2.0.0.aar\cafdeb2036fa1596ed9484e8c12f01a2\AndroidManifest.xml:6:5-44
+MERGED from [com.jakewharton.rxbinding2:rxbinding:2.0.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\rxbinding-2.0.0.aar\cafdeb2036fa1596ed9484e8c12f01a2\AndroidManifest.xml:6:5-44
+MERGED from [com.android.support:support-fragment:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-fragment-27.1.1.aar\da995120c1cc352e335ccffa91e80249\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-fragment:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-fragment-27.1.1.aar\da995120c1cc352e335ccffa91e80249\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-ui:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-core-ui-27.1.1.aar\594a1a53ffdd1ba5188bdf06f002e60e\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-ui:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-core-ui-27.1.1.aar\594a1a53ffdd1ba5188bdf06f002e60e\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-utils:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-core-utils-27.1.1.aar\4d9cb4a4b05473d0ff8479e24e4cfd87\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-utils:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-core-utils-27.1.1.aar\4d9cb4a4b05473d0ff8479e24e4cfd87\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-media-compat:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-media-compat-27.1.1.aar\c1249233f760047075d5c120e0cd4f60\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-media-compat:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-media-compat-27.1.1.aar\c1249233f760047075d5c120e0cd4f60\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:4.8.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\gifdecoder-4.8.0.aar\af24469385c64a4f94cc756da06ce50c\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.8.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\gifdecoder-4.8.0.aar\af24469385c64a4f94cc756da06ce50c\AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.support:support-compat:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-compat-27.1.1.aar\30c9fc501ad1756137047cf8651b3b8f\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-compat:27.1.1] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\support-compat-27.1.1.aar\30c9fc501ad1756137047cf8651b3b8f\AndroidManifest.xml:20:5-44
+MERGED from [io.reactivex.rxjava2:rxandroid:2.0.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\rxandroid-2.0.0.aar\1cfc3859aa9eb9816395eeb5e92368c0\AndroidManifest.xml:19:5-43
+MERGED from [io.reactivex.rxjava2:rxandroid:2.0.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\rxandroid-2.0.0.aar\1cfc3859aa9eb9816395eeb5e92368c0\AndroidManifest.xml:19:5-43
+MERGED from [android.arch.lifecycle:livedata-core:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\livedata-core-1.1.0.aar\40e959b86f62a4d9b7f9a5c08a09dc8e\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata-core:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\livedata-core-1.1.0.aar\40e959b86f62a4d9b7f9a5c08a09dc8e\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:viewmodel:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\viewmodel-1.1.0.aar\29935d5ecdd0d0c48dd4ab05db40d15b\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:viewmodel:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\viewmodel-1.1.0.aar\29935d5ecdd0d0c48dd4ab05db40d15b\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:runtime:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\runtime-1.1.0.aar\71d56ea3951e4a167ca30fe79202a9c0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:runtime:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\runtime-1.1.0.aar\71d56ea3951e4a167ca30fe79202a9c0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.core:runtime:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\runtime-1.1.0.aar\c4fdef6ecc534e44e1a34885a1252d10\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.core:runtime:1.1.0] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\runtime-1.1.0.aar\c4fdef6ecc534e44e1a34885a1252d10\AndroidManifest.xml:20:5-44
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+		ADDED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Android_Project\DuduBox\SharingRentbox\app\src\main\AndroidManifest.xml
+provider#com.just.agentweb.AgentWebFileProvider
+ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:12:9-20:20
+	android:grantUriPermissions
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:16:13-47
+	android:authorities
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:14:13-72
+	android:exported
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:15:13-37
+	android:name
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:13:13-66
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:17:13-19:60
+	android:resource
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:19:17-57
+	android:name
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:18:17-67
+activity#com.just.agentweb.ActionActivity
+ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:22:9-29:20
+	android:launchMode
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:26:13-42
+	android:windowSoftInputMode
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:28:13-72
+	android:exported
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:25:13-37
+	android:configChanges
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:24:13-74
+	android:theme
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:27:13-50
+	android:name
+		ADDED from [com.just.agentweb:agentweb:4.1.2] C:\Users\22949\.gradle\caches\transforms-1\files-1.1\agentweb-4.1.2.aar\bdda3ad2cfe12ade3f40b1fc079bc9cb\AndroidManifest.xml:23:13-60

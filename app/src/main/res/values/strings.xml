@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="ExtraTranslation">
+    <string name="app_name">SharingRentbox</string>
+    <string name="returns">归还</string>
+    <string name="returnss">归还</string>
+    <string name="lease">租借</string>
+    <string name="way">请选择使用方法</string>
+    <string name="chinese">中文</string>
+    <string name="english">英语</string>
+    <string name="thailand">泰语</string>
+    <string name="wechat">WeChatPay</string>
+    <string name="alipay">ALIPay</string>
+    <string name="card">LINEPay</string>
+    <string name="payment">请选择付款方式</string>
+    <string name="num">客服电话</string>
+    <string name="selectpayment">支付方式</string>
+    <string name="paydeposit">支付押金</string>
+    <string name="takeout">取出</string>
+    <string name="withdraw">APP下载</string>
+    <string name="language">语言</string>
+
+    <string name="yuan">THB</string>
+    <string name="minute">分钟</string>
+    <string name="capped">日封顶</string>
+    <string name="freetime">免费时长</string>
+
+    <string name="s1">移动电源租赁站</string>
+    <string name="s2">取下充电头</string>
+    <string name="s3">存放充电头</string>
+    <string name="s4">充电宝底部插入机柜</string>
+    <string name="s5">自动退还押金</string>
+    <string name="s6">支付通道维护中</string>
+</resources>

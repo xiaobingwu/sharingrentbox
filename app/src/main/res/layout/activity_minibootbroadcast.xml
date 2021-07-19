@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <SurfaceView
+        android:id="@+id/surfaceview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+
+    <ImageView
+        android:id="@+id/qrcode"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentBottom="true"
+        android:visibility="gone" />
+
+    <!--顶部状态栏-->
+    <RelativeLayout
+        android:id="@+id/relative"
+        android:layout_width="wrap_content"
+        android:layout_height="20dp"
+        android:background="@drawable/background_shape"
+        android:padding="5dp">
+
+
+        <TextView
+            android:id="@+id/tv_serialport"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="串口界面"
+            android:textColor="@color/red"
+            android:textSize="8dp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_toRightOf="@+id/tv_serialport"
+            android:text="状态"
+            android:textColor="@color/white"
+            android:textSize="8dp"
+            android:visibility="gone" />
+
+
+        <TextView
+            android:id="@+id/tv_mqtt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_toRightOf="@+id/tv_status"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="8dp" />
+
+        <TextView
+            android:id="@+id/tv_imei"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_toRightOf="@+id/tv_mqtt"
+            android:gravity="center_vertical|left"
+            android:paddingLeft="10dp"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="8dp" />
+
+        <TextView
+            android:id="@+id/tv_version"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="5dp"
+            android:layout_toRightOf="@+id/tv_imei"
+            android:gravity="center_vertical|left"
+            android:text="0.78"
+            android:textColor="#FFFFFF"
+            android:textSize="8dp" />
+
+        <TextView
+            android:id="@+id/tvBannerPointer"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="5dp"
+            android:layout_toRightOf="@+id/tv_version"
+            android:gravity="center_vertical|left"
+            android:text=""
+            android:textColor="#FFFFFF"
+            android:textSize="8dp" />
+
+        <TextView
+            android:id="@+id/tv_sim"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="5dp"
+            android:layout_toRightOf="@+id/tvBannerPointer"
+            android:gravity="center_vertical|left"
+            android:text=""
+            android:textColor="#FFFFFF"
+            android:textSize="8dp" />
+
+
+        <TextView
+            android:id="@+id/power"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="5dp"
+            android:layout_toRightOf="@+id/tv_sim"
+            android:gravity="center_vertical|left"
+            android:text=""
+            android:textColor="#FFFFFF"
+            android:textSize="8dp" />
+
+
+        <TextView
+            android:id="@+id/msg"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="5dp"
+            android:layout_toRightOf="@+id/power"
+            android:gravity="center_vertical|left"
+            android:text=""
+            android:textColor="#FFFFFF"
+            android:textSize="8dp" />
+
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/tv_num"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</RelativeLayout>

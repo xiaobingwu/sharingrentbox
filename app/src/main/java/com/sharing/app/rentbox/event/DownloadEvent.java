@@ -1,0 +1,20 @@
+package com.sharing.app.rentbox.event;
+
+public class DownloadEvent {
+
+    String log;
+    int version;
+
+    public DownloadEvent(int version ,String log) {
+        this.log = log;
+        this.version = version;
+    }
+
+    public String getLog() {
+        return log;
+    }
+
+    public int getVersion() {
+        return version;
+    }
+}

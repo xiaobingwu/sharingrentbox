@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet config="main"><source path="D:\Android_Project\DuduBox\SharingRentbox\app\src\main\assets"><file name="client/dudu.release.properties" path="D:\Android_Project\DuduBox\SharingRentbox\app\src\main\assets\client\dudu.release.properties"/></source><source path="D:\Android_Project\DuduBox\SharingRentbox\app\build\generated\assets\shaders\debug"/></dataSet><dataSet config="debug"><source path="D:\Android_Project\DuduBox\SharingRentbox\app\src\debug\assets"/></dataSet></merger>

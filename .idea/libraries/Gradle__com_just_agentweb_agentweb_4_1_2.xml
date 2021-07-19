@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: com.just.agentweb:agentweb-4.1.2">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/agentweb-4.1.2.aar/bdda3ad2cfe12ade3f40b1fc079bc9cb/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/agentweb-4.1.2.aar/bdda3ad2cfe12ade3f40b1fc079bc9cb/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.just.agentweb/agentweb/4.1.2/bf1a7aefdaa22150a6ba8290a6040433ba5cc70c/agentweb-4.1.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

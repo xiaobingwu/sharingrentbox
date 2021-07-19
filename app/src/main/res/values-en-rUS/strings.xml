@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="ExtraTranslation">
+    <string name="app_name">SharingRentbox</string>
+    <string name="returns">RETURN</string>
+    <string name="returnss">Return</string>
+    <string name="lease">RENTAL</string>
+    <string name="way">PLEASE CHOOSE HOW TO USE</string>
+    <string name="chinese">chinese</string>
+    <string name="english">english</string>
+    <string name="thailand">thailand</string>
+    <string name="wechat">WeChatPay</string>
+    <string name="alipay">ALIPay</string>
+    <string name="card">LINEPay</string>
+    <string name="payment">PLEASE SELECT MODE OF PAYMENT</string>
+    <string name="num">Custmer Service Hotline</string>
+    <string name="selectpayment">Payment method</string>
+    <string name="paydeposit">Pay deposit</string>
+    <string name="takeout">Take out</string>
+    <string name="withdraw">APP download</string>
+    <string name="language">Language</string>
+
+    <string name="yuan">THB</string>
+    <string name="minute">minute</string>
+    <string name="capped">Capped one day</string>
+    <string name="freetime">Free time</string>
+
+    <string name="s1">POWER BANK RENTAL STATION</string>
+    <string name="s2">Remove the charging head</string>
+    <string name="s3">Store the charging head</string>
+    <string name="s4">Insert the bottom of the power bank into the cabinet</string>
+    <string name="s5">Automatic deposit refund</string>
+    <string name="s6">The payment channel is under maintenance</string>
+</resources>

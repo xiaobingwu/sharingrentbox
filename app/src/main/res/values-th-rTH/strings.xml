@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="ExtraTranslation">
+    <string name="app_name">SharingRentbox</string>
+    <string name="returns">กลับ</string>
+    <string name="returnss">กลับ</string>
+    <string name="lease">เช่า</string>
+    <string name="way">โปรดเลือกวิธีใช้</string>
+    <string name="chinese">ชาวจีน</string>
+    <string name="english">อังกฤษ</string>
+    <string name="thailand">ประเทศไทย</string>
+    <string name="wechat">WeChatPay</string>
+    <string name="alipay">ALIPay</string>
+    <string name="card">LINEPay</string>
+    <string name="payment">โปรดเลือกวิธีการชำระเงิน</string>
+    <string name="num">สายด่วนผู้บริโภค</string>
+    <string name="selectpayment">วิธีการชำระเงิน</string>
+    <string name="paydeposit">จ่ายเงินมัดจำ</string>
+    <string name="takeout">เอาออก</string>
+    <string name="withdraw">ดาวน์โหลดแอป</string>
+    <string name="language">ภาษา</string>
+
+    <string name="yuan">THB</string>
+    <string name="minute">นาที</string>
+    <string name="capped">แคปวันเดียว</string>
+    <string name="freetime">เวลาว่าง</string>
+
+    <string name="s1">สถานีเช่าพาวเวอร์แบงค์</string>
+    <string name="s2">ถอดหัวชาร์จออก</string>
+    <string name="s3">จัดเก็บหัวชาร์จ</string>
+    <string name="s4">ใส่ด้านล่างของพาวเวอร์แบงค์เข้าไปในตู้</string>
+    <string name="s5">คืนเงินมัดจำอัตโนมัติ</string>
+    <string name="s6">ช่องทางการชำระเงินอยู่ระหว่างการบำรุงรักษา</string>
+</resources>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.sharing.app.rentbox"
+    android:installLocation="internalOnly"
+    android:sharedUserId="android.uid.system"
+    android:versionCode="17"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="22"
+        android:targetSdkVersion="27" />
+
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <permission android:name="android.permission.CHANGE_CONFIGURATION" />
+    <permission android:name="android.permission.WRITE_APN_SETTINGS" />
+    <permission android:name="android.permission.SHUTDOWN" />
+
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.USES_POLICY_FORCE_LOCK" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <permission android:name="android.permission.READ_LOGS" />
+    <permission android:name="android.permission.DEVICE_POWER" />
+    <permission android:name="android.permission.WRITE_SETTINGS" />
+    <permission android:name="android.permission.WAKE_LOCK" />
+    <permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <permission android:name="android.permission.USES_POLICY_FORCE_LOCK" />
+    <permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS" />
+
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+
+    <application
+        android:name="com.sharing.app.rentbox.MyApplication"
+        android:allowBackup="true"
+        android:debuggable="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme" >
+        <activity
+            android:name="com.sharing.app.rentbox.activity.MainActivity"
+            android:configChanges="locale"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:theme="@style/FullScreenTheme" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.sharing.app.rentbox.activity.DataActivity"
+            android:exported="true"
+            android:theme="@style/FullScreenTheme"
+            android:windowSoftInputMode="stateHidden" >
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <action android:name="android.intent.action.VIEW" />
+
+                <data android:mimeType="text/html" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.sharing.app.rentbox.activity.BootBroadCastActivity"
+            android:launchMode="singleTask"
+            android:theme="@style/FullScreenTheme" />
+
+        <!-- 另一個app發送數據廣播 -->
+        <receiver
+            android:name="com.sharing.app.rentbox.bootbroadcast.BootBroadCastMqttData"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="com.sharing.app.update.action.PACKAGE_MQTT_DATA" />
+                <action android:name="com.sharing.app.update.action.PACKAGE_MQTT_STATUS" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name="com.sharing.app.rentbox.serialport.SerialPortService"
+            android:enabled="true"
+            android:exported="true" />
+        <service
+            android:name="com.sharing.app.rentbox.serialport.SerialPortService2"
+            android:enabled="true"
+            android:exported="true" />
+        <service
+            android:name="com.sharing.app.rentbox.service.TimeService"
+            android:enabled="true"
+            android:exported="true" />
+        <service
+            android:name="com.sharing.app.rentbox.service.RebootService"
+            android:enabled="true"
+            android:exported="true" />
+        <service
+            android:name="com.sharing.app.rentbox.service.IoService"
+            android:enabled="true"
+            android:exported="true" />
+        <service
+            android:name="com.sharing.app.rentbox.service.ConfigService"
+            android:enabled="true"
+            android:exported="true" />
+        <service
+            android:name="com.sharing.app.rentbox.service.DefaultConfigService"
+            android:enabled="true"
+            android:exported="true" />
+
+        <!-- 注册网络监听广播 -->
+        <receiver android:name="com.sharing.app.rentbox.bootbroadcast.NetworkChangeReceiver" >
+
+            <!-- <intent-filter> -->
+            <!-- <action android:name="com.mmr.intent.action.ACTION_PHONE_SIGNAL_CHANGED"></action> -->
+            <!-- &lt;!&ndash;<action android:name="android.net.conn.CONNECTIVITY_CHANGE" />&ndash;&gt; -->
+            <!-- &lt;!&ndash;<action android:name="android.net.wifi.RSSI_CHANGED" />&ndash;&gt; -->
+            <!-- &lt;!&ndash;<action android:name="android.intent.action.AIRPLANE_MODE"></action>&ndash;&gt; -->
+            <!-- </intent-filter> -->
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+                <action android:name="android.net.wifi.WIFI_STATE_CHANGED" />
+                <action android:name="android.net.wifi.STATE_CHANGE" />
+            </intent-filter>
+        </receiver>
+
+        <!-- &lt;!&ndash;监听开机广播&ndash;&gt; -->
+        <!-- <receiver android:name=".bootbroadcast.BootBroadcastReceiver">   -->
+        <!--          <intent-filter>   -->
+        <!--              <action android:name="android.intent.action.BOOT_COMPLETED"/>   -->
+        <!--              <category android:name="android.intent.category.HOME"/>   -->
+        <!--          </intent-filter>   -->
+        <!--      </receiver> -->
+
+
+        <!-- &lt;!&ndash;监听关机广播&ndash;&gt; -->
+        <!-- <receiver android:name=".bootbroadcast.ShutdownBroadcastReceiver">   -->
+        <!--          <intent-filter>   -->
+        <!--              <action android:name="android.intent.action.ACTION_SHUTDOWN"/>   -->
+        <!--              <category android:name="android.intent.category.HOME"/>   -->
+        <!--          </intent-filter>   -->
+        <!--      </receiver> -->
+
+        <provider
+            android:name="com.just.agentweb.AgentWebFileProvider"
+            android:authorities="com.sharing.app.rentbox.AgentWebFileProvider"
+            android:exported="false"
+            android:grantUriPermissions="true" >
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/web_files_public" />
+        </provider>
+
+        <activity
+            android:name="com.just.agentweb.ActionActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:launchMode="standard"
+            android:theme="@style/actionActivity"
+            android:windowSoftInputMode="stateHidden|stateAlwaysHidden" >
+        </activity>
+    </application>
+
+</manifest>
